@@ -4,11 +4,13 @@ api-reference-comments: false
 
 code-in-text: false
 
-code-samples: false
+# CodeOmissions.yml, CodeLineLength.yml
+code-samples: true
 
 code-syntax: false
 
 # Placeholders.yml
 placeholders: true
 
-ui-elements: false
+# UIElements.yml, UILabels.yml
+ui-elements: true

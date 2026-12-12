@@ -5,4 +5,4 @@ nonword: true
 level: suggestion
 scope: list
 tokens:
-  - '^[a-z](?![\w-]*[A-Z])[\w-]*'
+  - '\A[a-z](?![\w-]*[A-Z])[\w-]*'

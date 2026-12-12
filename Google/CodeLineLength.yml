@@ -1,0 +1,9 @@
+extends: existence
+message: "Wrap code sample lines at 80 characters."
+link: 'https://developers.google.com/style/code-samples'
+nonword: true
+level: suggestion
+# A code block's text, line by line. Vale before 3.30.0 skips this scope.
+scope: 'raw & doc(pre)'
+tokens:
+  - '^[^\n]{81,}$'

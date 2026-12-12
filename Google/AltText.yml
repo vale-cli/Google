@@ -5,4 +5,4 @@ ignorecase: true
 level: warning
 scope: alt
 tokens:
-  - '^(?:an? )?(?:image|photo|picture|screenshot|graphic) of'
+  - '\A(?:an? )?(?:image|photo|picture|screenshot|graphic) of'

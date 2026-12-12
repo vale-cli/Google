@@ -6,4 +6,4 @@ nonword: true
 level: warning
 scope: link
 tokens:
-  - '^\s*(?:click here|here|this (?:article|document|page)|read more)[.!]?\s*$'
+  - '\A\s*(?:click here|here|this (?:article|document|page)|read more)[.!]?\s*\z'

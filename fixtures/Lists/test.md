@@ -9,3 +9,5 @@
 
 1. Open the console.
 2. click **Save**.
+- Install the package, then wait for the
+  server to restart before you continue.

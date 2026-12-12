@@ -26,7 +26,8 @@ numbers: true
 
 paragraph-structure: false
 
-phone-numbers: false
+# PhoneNumbers.yml
+phone-numbers: true
 
 procedures: false
 

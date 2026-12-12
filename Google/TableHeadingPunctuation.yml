@@ -5,4 +5,4 @@ nonword: true
 level: warning
 scope: table.header
 tokens:
-  - '(?:[.:…]|\.\.\.)\s*$'
+  - '(?:[.:…]|\.\.\.)\s*\z'

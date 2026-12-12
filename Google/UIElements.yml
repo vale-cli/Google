@@ -1,0 +1,11 @@
+extends: existence
+message: "Don't use '%s' to describe a UI element."
+link: 'https://developers.google.com/style/ui-elements'
+ignorecase: true
+level: suggestion
+tokens:
+  - 'toggle(?= (?:the|a|an|it|this|that|on|off)\b)'
+  - 'hamburger (?:icon|menu|button)s?'
+  - 'zipp(?:y|ies)'
+  - 'navigation (?:bar|pane|panel|window)s?'
+  - 'menu items?'

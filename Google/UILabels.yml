@@ -1,0 +1,9 @@
+extends: existence
+message: "Refer to the UI element by its label alone in '%s'."
+link: 'https://developers.google.com/style/ui-elements'
+nonword: true
+level: suggestion
+scope: raw
+tokens:
+  - '\b(?:[Cc]lick|[Tt]ap|[Pp]ress|[Ss]elect) the (?:\*\*[^*\n]+\*\*|"[^"\n]+") button'
+  - '\*\*[^*\n]+?\s?(?:\.\.\.|…)\*\*'

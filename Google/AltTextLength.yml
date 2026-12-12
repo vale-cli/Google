@@ -5,4 +5,4 @@ nonword: true
 level: suggestion
 scope: alt
 tokens:
-  - '^[\s\S]{156,}$'
+  - '\A[\s\S]{156,}\z'

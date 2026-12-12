@@ -1,0 +1,6 @@
+$ cdf ${ROOTDIR}/fixtures/PhoneNumbers
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:3:6:Google.PhoneNumbers:Separate the parts of the phone number '(415) 555-0132' with hyphens.
+test.md:3:24:Google.PhoneNumbers:Separate the parts of the phone number '415.555.0132' with hyphens.
+test.md:3:40:Google.PhoneNumbers:Separate the parts of the phone number '415 555 0132' with hyphens.
+test.md:5:19:Google.PhoneNumbers:Separate the parts of the phone number '+ 1-415-555-0132' with hyphens.

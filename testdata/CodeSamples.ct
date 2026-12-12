@@ -1,0 +1,5 @@
+$ cdf ${ROOTDIR}/fixtures/CodeSamples
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:11:1:Google.CodeOmissions:Mark omitted code with a comment, not an ellipsis.
+test.md:12:1:Google.CodeLineLength:Wrap code sample lines at 80 characters.
+test.md:19:1:Google.CodeOmissions:Mark omitted code with a comment, not an ellipsis.
