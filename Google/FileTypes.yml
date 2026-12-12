@@ -1,0 +1,8 @@
+extends: existence
+message: "Name the file type, not its extension, in '%s'."
+link: 'https://developers.google.com/style/filenames#refer-to-file-types'
+nonword: true
+level: suggestion
+scope: raw
+tokens:
+  - '\b[Aa]n?\s+`?\.[A-Za-z0-9]{1,5}`?\s+files?\b'

@@ -1,0 +1,8 @@
+extends: existence
+message: "Keep alt text to 155 characters or fewer."
+link: 'https://developers.google.com/style/images#alt-text'
+nonword: true
+level: suggestion
+scope: alt
+tokens:
+  - '^[\s\S]{156,}$'

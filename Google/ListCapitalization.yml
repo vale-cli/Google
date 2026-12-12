@@ -1,0 +1,8 @@
+extends: existence
+message: "Start the list item '%s' with a capital letter."
+link: 'https://developers.google.com/style/lists#capitalization-and-end-punctuation'
+nonword: true
+level: suggestion
+scope: list
+tokens:
+  - '^[a-z](?![\w-]*[A-Z])[\w-]*'

@@ -1,0 +1,8 @@
+extends: existence
+message: "Don't end a table header with punctuation."
+link: 'https://developers.google.com/style/tables#column-heads'
+nonword: true
+level: warning
+scope: table.header
+tokens:
+  - '(?:[.:…]|\.\.\.)\s*$'

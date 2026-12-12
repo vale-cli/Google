@@ -1,0 +1,8 @@
+$ cdf ${ROOTDIR}/fixtures/Slashes
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:3:14:Google.Slashes:Avoid the slash in 'and/or'; write out the words.
+test.md:5:9:Google.Slashes:Avoid the slash in 'c/o'; write out the words.
+test.md:5:31:Google.Slashes:Avoid the slash in 'w/'; write out the words.
+test.md:7:18:Google.Slashes:Avoid the slash in '5/6'; write out the words.
+test.md:7:36:Google.Slashes:Avoid the slash in '3/4'; write out the words.
+test.md:9:10:Google.Slashes:Avoid the slash in 'product/service'; write out the words.

@@ -1,0 +1,5 @@
+$ cdf ${ROOTDIR}/fixtures/Placeholders
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:3:32:Google.Placeholders:Don't use a possessive in the placeholder 'MY_PROJECT_ID'.
+test.md:5:10:Google.Placeholders:Don't use a possessive in the placeholder 'YOUR_API_KEY'.
+test.md:8:38:Google.Placeholders:Don't use a possessive in the placeholder 'YOUR_PROJECT'.

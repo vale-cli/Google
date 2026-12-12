@@ -27,4 +27,5 @@ quotation-marks: true
 # Semicolons.yml
 semicolons: true
 
-slashes: false
+# Slashes.yml
+slashes: true

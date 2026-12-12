@@ -1,0 +1,9 @@
+extends: existence
+message: "Use descriptive link text instead of '%s'."
+link: 'https://developers.google.com/style/link-text'
+ignorecase: true
+nonword: true
+level: warning
+scope: link
+tokens:
+  - '^\s*(?:click here|here|this (?:article|document|page)|read more)[.!]?\s*$'

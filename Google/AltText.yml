@@ -1,0 +1,8 @@
+extends: existence
+message: "Don't start alt text with '%s'."
+link: 'https://developers.google.com/style/images#alt-text'
+ignorecase: true
+level: warning
+scope: alt
+tokens:
+  - '^(?:an? )?(?:image|photo|picture|screenshot|graphic) of'

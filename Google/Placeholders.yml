@@ -1,0 +1,7 @@
+extends: existence
+message: "Don't use a possessive in the placeholder '%s'."
+link: 'https://developers.google.com/style/placeholders'
+level: suggestion
+scope: raw
+tokens:
+  - '(?:MY|YOUR)_[A-Z0-9]+(?:_[A-Z0-9]+)*'

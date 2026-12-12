@@ -1,0 +1,6 @@
+$ cdf ${ROOTDIR}/fixtures/Tables
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:3:3:Google.TableHeadings:'Field Name' should use sentence-style capitalization.
+test.md:3:27:Google.TableHeadingPunctuation:Don't end a table header with punctuation.
+test.md:7:38:Google.TableHeadingPunctuation:Don't end a table header with punctuation.
+test.md:11:3:Google.TableHeadings:'name' should use sentence-style capitalization.

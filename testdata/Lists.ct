@@ -1,0 +1,5 @@
+$ cdf ${ROOTDIR}/fixtures/Lists
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:3:3:Google.ListCapitalization:Start the list item 'install' with a capital letter.
+test.md:8:3:Google.ListCapitalization:Start the list item 'run-time' with a capital letter.
+test.md:11:4:Google.ListCapitalization:Start the list item 'click' with a capital letter.

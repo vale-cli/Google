@@ -8,6 +8,7 @@ code-samples: false
 
 code-syntax: false
 
-placeholders: false
+# Placeholders.yml
+placeholders: true
 
 ui-elements: false

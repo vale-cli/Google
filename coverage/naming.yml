@@ -2,6 +2,7 @@
 
 examples: false
 
-filenames: false
+# FileTypes.yml
+filenames: true
 
 trademarks: false

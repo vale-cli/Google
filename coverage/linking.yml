@@ -1,5 +1,6 @@
 # Linking — https://developers.google.com/style/
 
-cross-references: false
+# LinkText.yml
+cross-references: true
 
 headings-targets: false

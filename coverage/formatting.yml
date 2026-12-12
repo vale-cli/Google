@@ -5,7 +5,8 @@ dates-times: true
 
 format-examples: false
 
-images: false
+# AltText.yml, AltTextLength.yml
+images: true
 
 footnotes: false
 
@@ -13,7 +14,8 @@ headings: false
 
 italics-terms: false
 
-lists: false
+# ListCapitalization.yml
+lists: true
 
 mathematical-notation: false
 
@@ -28,7 +30,8 @@ phone-numbers: false
 
 procedures: false
 
-tables: false
+# TableHeadings.yml, TableHeadingPunctuation.yml
+tables: true
 
 # Units.yml
 units-of-measure: true

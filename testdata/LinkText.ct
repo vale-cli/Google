@@ -1,0 +1,6 @@
+$ cdf ${ROOTDIR}/fixtures/LinkText
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:3:24:Google.LinkText:Use descriptive link text instead of 'click here'.
+test.md:5:27:Google.LinkText:Use descriptive link text instead of 'here'.
+test.md:7:7:Google.LinkText:Use descriptive link text instead of 'this document'.
+test.md:9:2:Google.LinkText:Use descriptive link text instead of 'Read more.'.

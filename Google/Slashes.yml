@@ -1,0 +1,13 @@
+extends: existence
+message: "Avoid the slash in '%s'; write out the words."
+link: 'https://developers.google.com/style/slashes'
+nonword: true
+level: suggestion
+exceptions:
+  - client/server
+  - input/output
+  - read/write
+tokens:
+  - '\b(?:and/or|c/o|w/o?)(?!\w)'
+  - '(?<![\w/.:-])\d+/\d+(?![\w/.:-])'
+  - '(?<![\w./:@~-])[a-z]{3,}/[a-z]{3,}(?![\w/.:-])'
