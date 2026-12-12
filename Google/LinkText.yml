@@ -4,6 +4,11 @@ link: 'https://developers.google.com/style/link-text'
 ignorecase: true
 nonword: true
 level: warning
-scope: link
+# Read from the source, link by link, so that Vale before 3.17.0, which has
+# no `link` scope, runs it too: Markdown, HTML, reStructuredText, AsciiDoc.
+scope: raw
 tokens:
-  - '\A\s*(?:click here|here|this (?:article|document|page)|read more)[.!]?\s*\z'
+  - '(?<=\[\s*)(?:click here|here|this (?:article|document|page)|read more)[.!]?(?=\s*\][(\[])'
+  - '(?<=<a\b[^>]*>\s*)(?:click here|here|this (?:article|document|page)|read more)[.!]?(?=\s*</a>)'
+  - '(?<=`\s*)(?:click here|here|this (?:article|document|page)|read more)[.!]?(?=\s*<[^>\n]+>`__?)'
+  - '(?<=(?:link:|https?://)[^\s\[]+\[\s*)(?:click here|here|this (?:article|document|page)|read more)[.!]?(?=\s*\])'

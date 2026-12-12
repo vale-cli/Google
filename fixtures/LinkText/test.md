@@ -16,3 +16,7 @@ Change the setting in [this page's sidebar](https://example.com).
 
 For the full steps, see [the guide that explains it
 here](https://example.com).
+
+See <a href="https://example.com">click here</a>, or [Read more.][ref].
+
+[ref]: https://example.com

@@ -8,4 +8,4 @@ test.md:5:52:Google.UIElements:Don't use 'menu item' to describe a UI element.
 test.md:7:1:Google.UILabels:Refer to the UI element by its label alone in 'Click the **OK** button'.
 test.md:7:29:Google.UILabels:Refer to the UI element by its label alone in 'click the "Cancel" button'.
 test.md:9:7:Google.UILabels:Refer to the UI element by its label alone in '**Browse...**'.
-test.md:13:30:Google.UIElements:Don't use 'Navigation panel' to describe a UI element.
+test.md:13:28:Google.UIElements:Don't use 'Navigation panel' to describe a UI element.

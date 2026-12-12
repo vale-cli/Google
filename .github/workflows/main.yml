@@ -49,7 +49,7 @@ jobs:
 
           pip install yamllint pyyaml docutils
         env:
-          VALE_VERSION: 3.16.0
+          VALE_VERSION: 3.31.0
 
       - name: Lint
         run: yamllint -c .yamllint.yml Google/ coverage/
@@ -59,3 +59,12 @@ jobs:
 
       - name: Integration
         run: vale README.md
+
+      # An older Vale skips a rule on a scope it lacks; it must never fail on one.
+      - name: Oldest Vale
+        run: |
+          wget -q https://github.com/errata-ai/vale/releases/download/v3.16.0/vale_3.16.0_Linux_64-bit.tar.gz
+          mkdir old && tar -xzf vale_3.16.0_Linux_64-bit.tar.gz -C old
+          for d in fixtures/*/; do
+            (cd "$d" && "$GITHUB_WORKSPACE/old/vale" --no-exit . > /dev/null) || exit 1
+          done
